@@ -1,0 +1,118 @@
+body{
+    background-color: rgb(0, 0, 0);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.A{
+    color: rgb(211, 152, 74);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h1{
+    color: crimson;
+}
+.intro{
+    color: rgb(226, 43, 168);
+}
+p{
+    color: darkgreen;
+}
+ul{
+    color: rgb(0, 0, 0);
+}
+h4{
+    color: rgb(255, 162, 0);
+}
+h3{
+    color: rgb(34, 255, 0);
+}
+h5{
+    color: rgb(109, 86, 198);
+}
+.spc{
+    color: dodgerblue;
+}
+button{
+     margin: 2px;
+    padding: 5px;
+    color: black;
+    background-color: rgb(0, 0, 0);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-radius: 30px;
+    border: 2px solid black;
+}
+button:hover{
+    background-color: rgb(186, 88, 88);
+    color: rgb(210, 73, 73);
+}
+#intro{
+   height: 205px;
+    width: 1000px;
+    background-color: beige;
+    margin-left: 50px;
+    margin-top: 55px;
+    padding-left: 20px;
+    padding-top: 5px;
+    border-radius: 10px;
+
+}
+#about{
+    padding-top: 5px;
+    height: 170px;
+    width: 1000px;
+    margin-left: 50px;
+    margin-top: 50px;
+    padding-left: 20px;
+    padding-right: 10px;
+    background-color: beige;
+    border-radius: 10px;
+}
+#skills{
+    padding-top: 5px;
+     height: 200px;
+    width: 110px;
+     margin-left: 50px;
+    margin-top: 50px;
+    padding-left: 20px;
+     background-color: beige;
+     border-radius: 10px;
+}
+#project{
+    padding-top: 5px;
+    height: 170px;
+    width: 1000px;
+    margin-left: 50px;
+    margin-top: 50px;
+    padding-left: 20px;
+    background-color: beige;
+    border-radius: 10px;
+}
+#edu{
+     padding-top: 5px;
+    height: 210px;
+    width: 1000px;
+    margin-left: 50px;
+    margin-top: 50px;
+    padding-left: 20px;
+    padding-bottom: 5px;
+    background-color: beige;
+    border-radius: 10px;
+}
+#culea{
+     padding-top: 5px;
+    height: 170px;
+    width: 1000px;
+    margin-left: 50px;
+    margin-top: 50px;
+    padding-left: 20px;
+    background-color: beige;
+    border-radius: 10px;
+}
+#contact{
+     padding-top: 5px;
+    height: 170px;
+    width: 1000px;
+    margin-left: 50px;
+    margin-top: 50px;
+    padding-left: 20px;
+    background-color: beige;
+    border-radius: 10px;
+}
